@@ -5,3 +5,9 @@ All notable changes are recorded here. The format follows
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+### Added
+
+- Gradle project on Java 21 with Spock tests.
+- `GET /health`, which returns `{"status":"UP"}`.
+- GitHub Actions workflow that builds and tests every pull request and every push to `main`.
