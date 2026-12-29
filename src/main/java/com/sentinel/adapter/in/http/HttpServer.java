@@ -9,6 +9,10 @@ public class HttpServer {
 
     public HttpServer(int port) {
         http.port(port);
+        http.get("/health", (request, response) -> {
+            response.type("application/json");
+            return "{\"status\":\"UP\"}";
+        });
     }
 
     /** Starts the server and returns once it is accepting requests. */
