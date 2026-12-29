@@ -1,0 +1,38 @@
+plugins {
+    id 'groovy' // compiles the Java code and the Groovy (Spock) specs
+    id 'application' // adds ./gradlew run
+}
+
+group = 'com.sentinel'
+version = '0.1.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.sparkjava:spark-core:2.9.4'
+    runtimeOnly 'org.slf4j:slf4j-simple:2.0.20'
+}
+
+testing {
+    suites {
+        test {
+            useSpock('2.4-groovy-4.0')
+        }
+    }
+}
+
+application {
+    mainClass = 'com.sentinel.config.Main'
+}
+
+tasks.withType(Test).configureEach {
+    testLogging { events 'passed', 'skipped', 'failed' }
+}
