@@ -10,8 +10,7 @@ endpoints later. The candidates were SparkJava, Javalin and Spring Boot.
 ## Decision
 
 Use SparkJava 2.9.4 (`com.sparkjava:spark-core`). It is a micro web framework and has nothing to do
-with Apache Spark. A route is one line, there is no dependency injection container to learn, and it
-matches the stack this project is practising for.
+with Apache Spark. A route is one line, and there is no dependency injection container to configure.
 
 All SparkJava code stays inside `adapter.in.http`. The domain and application layers never import it.
 
