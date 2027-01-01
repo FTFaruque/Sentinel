@@ -5,7 +5,7 @@
 A real-time fraud scoring service for card transactions, built in small, tested releases.
 
 A transaction goes in; a risk score, a decision (`AUTHORISE`, `CHALLENGE` or `BLOCK`) and the
-reasons come out. The full roadmap is in [PLAN.md](PLAN.md).
+reasons come out.
 
 **Status:** v0.1.0, a walking skeleton. The build, the tests, the HTTP server and CI work end to end.
 Rules-only scoring arrives in v0.2.0.
@@ -37,3 +37,20 @@ without a server or a database.
 
 Design decisions are recorded in [docs/adr](docs/adr), and measured numbers in
 [docs/results.md](docs/results.md).
+
+## Roadmap
+
+| Release | Adds |
+| --- | --- |
+| **v0.1** | Walking skeleton: build, tests, HTTP server and CI |
+| v0.2 | Rules-only scoring |
+| v0.3 | Postgres and an append-only audit |
+| v0.4 | Real-time signals in Redis |
+| v0.5 | Machine-learning model alongside the rules |
+| v0.6 | Metrics, rate limiting and load tests |
+| v0.7 | Model registry and retraining |
+| v0.8 | Analyst review console |
+| v0.9 | Plain-English explanations of decisions |
+| v0.10 | Kubernetes and a cloud demo |
+| v0.11 | Kafka event processing |
+| v0.12 | Resilience and scaling tests |
