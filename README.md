@@ -23,7 +23,7 @@ Run the tests with `./gradlew test`. The full demo is in [docs/demo/v0.1.md](doc
 
 ## How the code is organised
 
-Sentinel uses ports and adapters. Dependencies point inward, so the scoring logic can be tested
+Sentinel uses ports and adapters (hexagonal architecture). Dependencies point inward, so the scoring logic can be tested
 without a server or a database.
 
 | Package | Holds |
