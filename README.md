@@ -11,7 +11,7 @@ genuine. Sentinel is designed to make that decision. It takes a transaction and 
 - a **decision**: `AUTHORISE` the payment, `CHALLENGE` the customer to prove who they are, or `BLOCK` it
 - the **reasons** behind the decision, so that a person can check it
 
-> **Current release: v0.1.0.** This release is the foundation: the service starts, reports its health,
+> **Current release: v0.1.0.** This release is the foundation — the service starts, reports its health,
 > and is tested on every change. It does not score transactions yet.
 
 ## Contents
